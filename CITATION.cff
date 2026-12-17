@@ -1,19 +1,28 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article below."
-title: "Decoupling chronological-age signal from mortality signal across first- and second-generation epigenetic clocks: analysis code"
+title: "Decoupling chronological-age signal from mortality signal across first and second-generation epigenetic clocks: analysis code"
 type: software
 license: MIT
+version: 1.0.0
 repository-code: "https://github.com/dante-yg/decoupling-chronological-age-from-mortality-signal-epigenetic-clocks"
 authors:
-  - family-names: Gogul
-    given-names: Muthukumar Yugan
-    affiliation: "Department of Biological Science, Chosun University, Gwangju, Republic of Korea"
+  - family-names: Muthukumar
+    given-names: Yugan Gogul
+    orcid: "https://orcid.org/0009-0003-8249-7734"
+    affiliation: "Department of Biological Science, College of Natural Sciences, Chosun University, Gwangju, Republic of Korea"
   - family-names: Vijayakumar
     given-names: Karthikeyan A.
-    affiliation: "Department of Biological Science, Chosun University, Gwangju, Republic of Korea"
+    affiliation: "Department of Biological Science, College of Natural Sciences, Chosun University, Gwangju, Republic of Korea"
+  - family-names: Park
+    given-names: Jonghyung
+    affiliation: "Meninblox, Inc., Gwangju, Republic of Korea"
   - family-names: Cho
     given-names: Gwang-Won
-    affiliation: "Department of Biological Science, Chosun University, Gwangju, Republic of Korea"
+    affiliation: "Department of Biological Science, College of Natural Sciences, Chosun University, Gwangju, Republic of Korea"
+identifiers:
+  - type: doi
+    value: 10.1016/j.archger.2026.106513
+    description: "The article this code accompanies"
 keywords:
   - epigenetic clocks
   - DNA methylation
@@ -22,13 +31,21 @@ keywords:
   - aging
 preferred-citation:
   type: article
-  title: "Decoupling chronological-age signal from mortality signal across first- and second-generation epigenetic clocks"
+  title: "Decoupling chronological-age signal from mortality signal across first and second-generation epigenetic clocks"
   journal: "Archives of Gerontology and Geriatrics"
-  status: submitted
+  volume: 154
+  start: 106513
+  year: 2027
+  month: 3
+  doi: 10.1016/j.archger.2026.106513
+  url: "https://doi.org/10.1016/j.archger.2026.106513"
   authors:
-    - family-names: Gogul
-      given-names: Muthukumar Yugan
+    - family-names: Muthukumar
+      given-names: Yugan Gogul
+      orcid: "https://orcid.org/0009-0003-8249-7734"
     - family-names: Vijayakumar
       given-names: Karthikeyan A.
+    - family-names: Park
+      given-names: Jonghyung
     - family-names: Cho
       given-names: Gwang-Won
