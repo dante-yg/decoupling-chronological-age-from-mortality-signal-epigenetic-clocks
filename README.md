@@ -1,11 +1,23 @@
-# Decoupling chronological-age signal from mortality signal across first- and second-generation epigenetic clocks
+# Decoupling chronological-age signal from mortality signal across first and second-generation epigenetic clocks
 
+[![Article DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.archger.2026.106513-0b5394.svg)](https://doi.org/10.1016/j.archger.2026.106513)
+[![Journal: Archives of Gerontology and Geriatrics](https://img.shields.io/badge/Journal-Arch%20Gerontol%20Geriatr%202027-orange.svg)](https://doi.org/10.1016/j.archger.2026.106513)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python: 3.11 | 3.12](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue.svg)](requirements.txt)
 
-*Status: code for a manuscript under review at Archives of Gerontology and Geriatrics*
+Analysis code for the article:
+
+> **Muthukumar YG, Vijayakumar KA, Park J, Cho GW.** Decoupling chronological-age signal from mortality signal across first and second-generation epigenetic clocks. *Archives of Gerontology and Geriatrics*. 2027;154:106513. [https://doi.org/10.1016/j.archger.2026.106513](https://doi.org/10.1016/j.archger.2026.106513)
 
 This repository contains the analysis code for our study testing whether ten CpGs selected for age prediction (EpiClock) also carry information about mortality once chronological age is taken into account. Models were developed in the Framingham Heart Study (FHS) and validated in the Women's Health Initiative (WHI), and the results were compared with the Horvath, Hannum, PhenoAge and GrimAge clocks.
+
+## Key findings
+
+- The ten age-selected CpGs track chronological age closely (r ≈ 0.90).
+- Their mortality risk score discriminates death less well than age alone (test C-index 0.782 vs 0.824).
+- The CpGs add no discrimination beyond age and sex, whereas GrimAge does, in FHS only.
+- The age-adjusted association is modest and variable, similar to the Hannum clock.
+- What a clock captures may depend on the outcome used to train it.
 
 [![Workflow schematic: development of 10-CpG survival models in FHS, external validation in WHI, and age-decoupling survival analysis comparing predicted biological age against Horvath, Hannum, PhenoAge, and GrimAge clocks.](docs/graphical_abstract.png)](docs/graphical_abstract.png)
 *Workflow schematic: development of 10-CpG survival models in FHS, external validation in WHI, and age-decoupling survival analysis comparing predicted biological age against Horvath, Hannum, PhenoAge, and GrimAge clocks.*
@@ -18,12 +30,12 @@ The folders are numbered in the order they are run.
 2. **02_model_training**: trains CoxNet, Weibull AFT, survival SVM, MTLR and random survival forest on the 10 CpGs, with and without four clinical markers, plus a stacked ensemble.
 3. **03_epigenetic_clocks**: calculates the Horvath, Hannum, PhenoAge and GrimAge clocks with pyaging.
 4. **04_main_analyses**: converts the CoxNet risk score to years and fits Cox models with and without adjustment for age and sex, for our score and for each clock.
-5. **05_figures_and_tables**: produces the manuscript figures and tables from the saved results.
+5. **05_figures_and_tables**: produces the figures and tables of the published article from the saved results.
 
 Two further folders are optional:
 
 - **06_revision_analyses**: additional analyses requested during peer review, one subfolder per reviewer comment.
-- **07_supporting_analyses**: robustness checks that are not reported in the manuscript.
+- **07_supporting_analyses**: robustness checks that are not reported in the article.
 
 For scientific background and study design, see [docs/ABOUT.md](docs/ABOUT.md). To find the code behind a particular table or figure, see [PAPER_TO_CODE.md](PAPER_TO_CODE.md).
 
@@ -86,9 +98,27 @@ To verify that the code and dependencies execute properly without requiring appr
 
 ## Citation
 
-If you use this code, please cite:
+If you use this code, please cite the article:
 
-Gogul MY, Vijayakumar KA, Cho GW. Decoupling chronological-age signal from mortality signal across first- and second-generation epigenetic clocks. *Archives of Gerontology and Geriatrics* (under review).
+Muthukumar YG, Vijayakumar KA, Park J, Cho GW. Decoupling chronological-age signal from mortality signal across first and second-generation epigenetic clocks. *Archives of Gerontology and Geriatrics*. 2027;154:106513. doi:[10.1016/j.archger.2026.106513](https://doi.org/10.1016/j.archger.2026.106513)
+
+```bibtex
+@article{muthukumar2027decoupling,
+  title   = {Decoupling chronological-age signal from mortality signal across first and second-generation epigenetic clocks},
+  author  = {Muthukumar, Yugan Gogul and Vijayakumar, Karthikeyan A. and Park, Jonghyung and Cho, Gwang-Won},
+  journal = {Archives of Gerontology and Geriatrics},
+  volume  = {154},
+  pages   = {106513},
+  year    = {2027},
+  doi     = {10.1016/j.archger.2026.106513}
+}
+```
+
+Citation metadata is also available in [CITATION.cff](CITATION.cff) (use **Cite this repository** in the sidebar).
+
+## Contact
+
+Correspondence: Gwang-Won Cho, Department of Biological Science, Chosun University, Gwangju, Republic of Korea. For questions about the code, please open an [issue](https://github.com/dante-yg/decoupling-chronological-age-from-mortality-signal-epigenetic-clocks/issues).
 
 ## License
 
