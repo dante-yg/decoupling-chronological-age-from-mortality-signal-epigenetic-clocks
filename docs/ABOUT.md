@@ -17,6 +17,10 @@ This study addresses a fundamental question in biogerontology:
 3. **Decoupling Analysis:** Multivariable Cox proportional hazards models evaluating hazard ratios (HR) and discrimination (Harrell's C-index) with and without chronological age and sex adjustment.
 4. **Epigenetic Clock Benchmarking:** Standardized head-to-head comparison against four established clocks (Horvath, Hannum, PhenoAge, GrimAge) computed via `pyaging`.
 
-## Research Team & Status
-- **Affiliation:** Department of Biological Science, Chosun University, Gwangju, Republic of Korea
-- **Status:** Code accompanying a manuscript under revision at *Archives of Gerontology and Geriatrics*.
+## Publication
+- **Article:** Muthukumar YG, Vijayakumar KA, Park J, Cho GW. Decoupling chronological-age signal from mortality signal across first and second-generation epigenetic clocks. *Archives of Gerontology and Geriatrics*. 2027;154:106513. [https://doi.org/10.1016/j.archger.2026.106513](https://doi.org/10.1016/j.archger.2026.106513)
+- **Status:** Published (Volume 154, March 2027).
+
+## Research Team
+- Yugan Gogul Muthukumar, Karthikeyan A. Vijayakumar and Gwang-Won Cho (corresponding author): Department of Biological Science, Chosun University, Gwangju, Republic of Korea
+- Jonghyung Park: Meninblox, Inc., Gwangju, Republic of Korea
